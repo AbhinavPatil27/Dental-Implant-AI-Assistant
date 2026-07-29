@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dental Implant AI Assistant</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="chat-container">
+
+
+    <div class="chat-header">
+        🦷 AI Dental Implant Assistant
+    </div>
+
+
+
+    <div class="welcome">
+
+        <h2>Welcome {{ patient_name }}</h2>
+
+        <p>
+            Ask me anything about dental implants,
+            appointments, recovery, eligibility and after-care.
+        </p>
+
+    </div>
+
+
+
+    <div id="chat-box" class="chat-box">
+
+
+        <div class="bot-message">
+
+            👨‍⚕️ Hello {{ patient_name }}! 👋
+
+            <br><br>
+
+            I am your AI Dental Assistant.
+
+            <br><br>
+
+            You can ask me:
+
+            <ul>
+
+                <li>🦷 Dental Implant</li>
+
+                <li>💰 Cost</li>
+
+                <li>📅 Appointment</li>
+
+                <li>❤️ Recovery</li>
+
+                <li>🪥 After Care</li>
+
+            </ul>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <div id="voice-status"></div>
+
+
+
+    <div class="input-area">
+
+
+        <input
+
+        type="text"
+
+        id="userInput"
+
+        placeholder="Type your message..."
+
+        >
+
+
+
+        
+
+        <button onclick="sendMessage()">
+
+        ➤
+
+        </button>
+
+
+    </div>
+
+
+
+</div>
+
+
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+
+</body>
+
+</html>

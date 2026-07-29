@@ -1,0 +1,22 @@
+[
+    {
+        "keywords": ["implant", "dental implant"],
+        "answer": "A dental implant is an artificial tooth root placed into the jawbone to support a replacement tooth."
+    },
+    {
+        "keywords": ["pain", "hurt", "painful"],
+        "answer": "The procedure is usually performed under local anesthesia, so most patients feel little or no pain during surgery."
+    },
+    {
+        "keywords": ["cost", "price", "fees"],
+        "answer": "The cost depends on the clinic, implant type, and additional procedures required."
+    },
+    {
+        "keywords": ["recovery", "healing"],
+        "answer": "Healing usually takes between 3 and 6 months before the permanent crown is placed."
+    },
+    {
+        "keywords": ["after care", "care", "clean"],
+        "answer": "Brush twice a day, floss regularly, avoid smoking, and attend follow-up appointments."
+    }
+]

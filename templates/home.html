@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmileCare AI Dental Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        🦷 <span>SmileCare</span>
+    </div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="/register_page">AI Chat</a></li>
+    </ul>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>AI Dental Implant Consultation</h1>
+
+        <p>
+            Get instant guidance about dental implants, check your eligibility,
+            book appointments, and receive AI-powered assistance anytime.
+        </p>
+
+        <a href="/register_page">
+            <button class="btn">Start Consultation</button>
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <!-- Change image.png if your filename is different -->
+        <img src="{{ url_for('static', filename='images/image.png') }}" alt="Dental Implant">
+
+    </div>
+
+</section>
+
+<section id="features" class="features">
+
+    <h2>Why Choose SmileCare?</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🦷 Implant Guidance</h3>
+            <p>Learn everything about dental implants from an AI assistant.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 AI Chatbot</h3>
+            <p>Ask dental questions anytime and receive instant responses.</p>
+        </div>
+
+        <div class="card">
+            <h3>📅 Appointment Booking</h3>
+            <p>Book appointments quickly through the chatbot.</p>
+        </div>
+
+        <div class="card">
+            <h3>📄 PDF Reports</h3>
+            <p>Generate and download patient consultation reports.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div>
+        <h2>500+</h2>
+        <p>Patients Assisted</p>
+    </div>
+
+    <div>
+        <h2>24/7</h2>
+        <p>AI Support</p>
+    </div>
+
+    <div>
+        <h2>98%</h2>
+        <p>User Satisfaction</p>
+    </div>
+
+    <div>
+        <h2>100%</h2>
+        <p>Secure Records</p>
+    </div>
+
+</section>
+
+<footer id="about">
+
+    <p>
+        © 2026 SmileCare AI Dental Assistant | Developed for Dental Implant Consultation & Management
+    </p>
+
+</footer>
+
+</body>
+
+</html>

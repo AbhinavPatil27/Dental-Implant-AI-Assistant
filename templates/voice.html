@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Dental Voice Assistant</title>
+
+</head>
+
+
+<body>
+
+<h2>🎤 Dental Implant Voice Assistant</h2>
+
+
+<button onclick="startRecording()">
+Start Recording
+</button>
+
+
+<p id="status"></p>
+
+
+<h3>Converted Text:</h3>
+
+<p id="text"></p>
+
+
+<script>
+
+let recorder;
+let chunks = [];
+
+
+function startRecording(){
+
+    let status = document.getElementById("status");
+
+    navigator.mediaDevices.getUserMedia({
+        audio:true
+    })
+
+    .then(stream=>{
+
+
+        recorder = new MediaRecorder(stream);
+
+        chunks=[];
+
+        recorder.start();
+
+
+        status.innerHTML="🎤 Recording...";
+
+
+        recorder.ondataavailable=function(e){
+
+            chunks.push(e.data);
+
+        };
+
+
+        recorder.onstop=function(){
+
+
+            status.innerHTML="⏳ Converting...";
+
+
+            let audioBlob=new Blob(
+                chunks,
+                {type:"audio/webm"}
+            );
+
+
+            let formData=new FormData();
+
+
+            formData.append(
+                "audio",
+                audioBlob,
+                "voice.webm"
+            );
+
+
+
+            fetch("/voice",{
+
+                method:"POST",
+
+                body:formData
+
+            })
+
+            .then(res=>res.json())
+
+            .then(data=>{
+
+
+                document.getElementById("text").innerHTML=data.text;
+
+
+                status.innerHTML="✅ Done";
+
+
+            });
+
+
+        };
+
+
+        setTimeout(()=>{
+
+            recorder.stop();
+
+            stream.getTracks().forEach(
+                track=>track.stop()
+            );
+
+
+        },5000);
+
+
+
+    });
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

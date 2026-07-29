@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Patient</title>
+
+    <style>
+
+        body{
+            font-family:Arial;
+            background:#f4f4f4;
+            margin:40px;
+        }
+
+        .container{
+            width:450px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+        }
+
+        h2{
+            text-align:center;
+            color:#0077b6;
+        }
+
+        input,select{
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+            margin-bottom:20px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:#0077b6;
+            color:white;
+            border:none;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#005f87;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Edit Patient</h2>
+
+<form method="POST">
+
+<label>Name</label>
+
+<input
+type="text"
+name="name"
+value="{{patient[1]}}"
+required>
+
+<label>Age</label>
+
+<input
+type="number"
+name="age"
+value="{{patient[2]}}"
+required>
+
+<label>Smoking</label>
+
+<select name="smoking">
+
+<option {% if patient[3]=="Yes" %}selected{% endif %}>Yes</option>
+<option {% if patient[3]=="No" %}selected{% endif %}>No</option>
+
+</select>
+
+<label>Diabetes</label>
+
+<select name="diabetes">
+
+<option {% if patient[4]=="Yes" %}selected{% endif %}>Yes</option>
+<option {% if patient[4]=="No" %}selected{% endif %}>No</option>
+
+</select>
+
+<button type="submit">
+
+Update Patient
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
