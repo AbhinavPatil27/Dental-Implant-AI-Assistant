@@ -182,3 +182,29 @@ background:#023e8a;
     background:#1e7e34;
 
 }
+.chat-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#0077b6;
+    color:white;
+    padding:18px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.back-btn{
+    background:white;
+    color:#0077b6;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#caf0f8;
+}
